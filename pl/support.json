@@ -14,19 +14,19 @@
       "follower": {
         "character": "Dołączając do tego poziomu otrzymasz opcję zaprojektowania wyglądu <0>postaci w grze</0> przy udziale teamu deweloperów gry.",
         "patreon": "Tylko dostępne na Patreon",
-        "price": "232,50 PLN + VAT",
+        "price": "200 PLN + VAT",
         "role": "Ranga <0>Cult Follower</0> na serwerze Discord gry WalkScape.",
         "title": "Cult Follower"
       },
       "leader": {
         "item": "Dołączając do tego poziomu otrzymasz opcję zaprojektowania <0>przedmiotu w grze</0> przy udziale deweloperów. Ten przedmiot będzie miał twoje imię w opisie.",
-        "price": "462,50 PLN + VAT",
+        "price": "400 PLN + VAT",
         "role": "Ranga <0>Cult Leader</0> na serwerze Discord gry WalkScape.",
         "title": "Cult Leader"
       },
       "title": "Benefity Wspierających",
       "walker": {
-        "price": "20 PLN / 117,50 PLN na miesiąc (plus VAT)",
+        "price": "18 PLN / 100 PLN na miesiąc (plus VAT)",
         "role": "Ranga <0>Supporter</0> na serwerze Discord gry WalkScape.",
         "title": "Wszyscy Podróżnicy"
       }
