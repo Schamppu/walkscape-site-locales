@@ -10,7 +10,8 @@
       "buyMeACoffee": "Buy me a coffee",
       "patreon": "Patreon",
       "accept": "Accept",
-      "reject": "Reject"
+      "reject": "Reject",
+      "getItOnGooglePlay": "Get it on Google Play"
     },
     "routes": {
       "home": "Home",

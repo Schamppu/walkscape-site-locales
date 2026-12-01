@@ -7,23 +7,37 @@
     "title": "Help",
     "getGame": {
       "title": "How to get the game",
+      "tabs": {
+        "android": "Android",
+        "ios": "iOS"
+      },
+      "app": {
+        "title": "Sign up for free in the app",
+        "instructions-1": "Download the game through the <5>Google Play Store</5>.",
+        "instructions-2": "Select the language and step counting source.",
+        "instructions-3": "Follow the on-screen instructions to register a new account, verify your email and join the waitlist."
+      },
       "free": {
-        "title": "To sign up for free:",
+        "title": "Sign up for free in the Portal",
         "note": "Note",
         "noteContent": "A limited amount of invites will be sent out at a time, but you can ensure access by becoming a supporter! Read on if you've already registered an account in the portal and <0>supported the game</0>.",
         "instructions-1": "Create an account in the <0>WalkScape portal</0>. Be sure to verify your email address (the verification emails occasionally end up in the spam folder).",
         "instructions-2": "Navigate to the <1>Account</1> page and select <2>Apply for beta access</2>.",
         "instructions-3": "Wait for an invite. We send out invitations from time to time, so keep an eye on youer email inbox."
       },
+      "googlePlay": {
+        "title": "Link Google Play account",
+        "instructions-1": "No extra steps needed! When you support through the Android app using Google Play, the payment is automatically linked to your WalkScape account."
+      },
       "oauth": {
-        "title": "Linking account with OAuth (Patreon):",
+        "title": "Link Patreon account",
         "instructions-1": "Head over to the <1>Account</1> page.",
         "instructions-2": "Choose the <4>Login with Patreon</4> button in the <2>Link a Patreon account</2> section.",
         "instructions-3": "The site should ask for your Patreon credentials. Enter the email and password of the account that has subscribed to WalkScape on Patreon.",
         "instructions-4": "If everything goes fine, you should see a success screen, in which case your account is linked and your subscription status should be immediately visible on the Account screen. If something goes wrong, you may want to try linking the account with email and code, as described below."
       },
       "email": {
-        "title": "Linking account with email and code (BMAC):",
+        "title": "Link Buy Me a Coffee account",
         "instructions-2": "Enter the email used for your Patreon/BMAC account in the corresponding field and hit <4>GET CODE</4>.",
         "instructions-3": "You should receive an email with a verification code in the provided address. Enter the code on the account page and hit <4>LINK ACCOUNT</4>.",
         "instructions-4": "That should do it and your subscription status should be visible on the account page. Please note that in some cases it might take a few hours for the system to fully synchronize."
@@ -39,7 +53,7 @@
       },
       "howCanIGet": {
         "question": "How can I get the game?",
-        "answer": "WalkScape is in closed beta, which means you need to be invited to play. We invite players who have filled out an application as we need new testers. The queue times vary, but most players get an invite after a few months. You are guaranteed an instant invite to the game if you have supported the project on Patreon or Buy Me a Coffee."
+        "answer": "WalkScape is in closed beta, which means you need to be invited to play. We invite players who have filled out an application as we need new testers. The queue times vary, but most players get an invite after a few months. You are guaranteed an instant invite to the game if you have supported the project on Patreon, Buy Me a Coffee or Google Play."
       },
       "closedBetaEnd": {
         "question": "When will the game leave closed beta status?",

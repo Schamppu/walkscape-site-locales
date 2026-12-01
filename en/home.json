@@ -9,7 +9,8 @@
       "waveActive": "We are currently sending out Beta invites!",
       "waveUndefined": "The next closed Beta wave is coming soon! Subscribe to our <0>newsletter</0> and follow our <1>social media</1> to stay up to date!",
       "playNow": "Play Now!",
-      "supportToStart": "<0>Patreon</0> and <1>Buy Me a Coffee</1> supporters can now start playing immediately!"
+      "supportToStart": "<0>Patreon</0>, <1>Buy Me a Coffee</1> and <2>Google Play</2> supporters can now start playing immediately!",
+      "playOnIOS": "Play on iOS"
     },
     "howToPlay": {
       "title": "How to get access?",
