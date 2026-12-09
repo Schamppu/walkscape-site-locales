@@ -52,26 +52,40 @@
             "free": {
                 "instructions-3": "Attendi un invito. Ogni tanto inviamo inviti, quindi tieni d'occhio la tua casella di posta elettronica.",
                 "noteContent": "Verrà inviato un numero limitato di inviti alla volta, ma puoi assicurarti l'accesso diventando un sostenitore! Continua a leggere se hai già registrato un account sul Portal e <0>sostenuto il gioco</0>.",
-                "title": "Per registrarsi gratuitamente:",
+                "title": "Registrati gratis sul Portal",
                 "note": "Nota",
                 "instructions-1": "Crea un profilo sul <0>WalkScape Portal</0>. Assicurati di verificare il tuo indirizzo email (l'email di verifica a volte finisce nella cartella di spam).",
                 "instructions-2": "Vai alla pagina <1>Account</1> e seleziona <2>Candidati per l'accesso alla beta</2>."
             },
             "oauth": {
                 "instructions-2": "Scegli il tasto <4>Accedi con Patreon</4> nella sezione <2>Collega un profilo Patreon</2>.",
-                "title": "Collegare un profilo con OAuth (Patreon):",
+                "title": "Collega l'account Patreon",
                 "instructions-1": "Vai alla pagina <1>Account</1>.",
                 "instructions-3": "Il sito dovrebbe chiedere le tue credenziali Patreon. Inserisci email e password del profilo Patreon con l'abbonamento a WalkScape.",
                 "instructions-4": "Se tutto va a buon fine, dovresti vedere una schermata di successo, il tuo profilo è stato collegato e il tuo stato dell'abbonamento dovrebbe essere immediatamente visibile nella pagina Account. Se qualcosa dovesse andare storto, potresti provare a collegare il profilo con email e codice, come descritto di seguito."
             },
             "email": {
-                "instructions-4": "Questo dovrebbe risolvere e il tuo abbonamento dovrebbe essere visibile sulla pagina del prifilo. Si prega di notare che in alcuni casi potrebbero essere necessarie alcune ore per la corretta sincronizzazione del sistema.",
+                "instructions-4": "Questo dovrebbe risolvere e il tuo abbonamento dovrebbe essere visibile nella pagina dell'account. Si prega di notare che in alcuni casi potrebbero essere necessarie alcune ore per la corretta sincronizzazione del sistema.",
                 "instructions-3": "Dovresti ricevere un'email con il codice di verifica nella casella di posta indicata. Inserisci il codice sulla pagina del profilo e premi <4>COLLEGA PROFILO</4>.",
-                "title": "Collegare il profilo con email e codice (BMAC):",
+                "title": "Collega l'account Buy Me a Coffee",
                 "instructions-2": "Inserisci l'email usata per il tuo profilo Patreon/BMAC nel campo corrispondente e premi <4>RICEVI IL CODICE</4>."
             },
             "title": "Come ottenere il gioco",
-            "instructions-finish": "Però, se impiega più di 4 ore o se hai avuto altri problemi nel processo, prova a controllare la sezione FAQ di seguito o <0>Contattaci</0>."
+            "instructions-finish": "Però, se impiega più di 4 ore o se hai avuto altri problemi nel processo, prova a controllare la sezione FAQ di seguito o <0>Contattaci</0>.",
+            "tabs": {
+                "android": "Android",
+                "ios": "iOS"
+            },
+            "app": {
+                "title": "Registrati gratis nell'app",
+                "instructions-1": "Scarica il gioco dal <5>Google Play Store</5>.",
+                "instructions-2": "Seleziona la lingua e la fonte di conteggio dei passi.",
+                "instructions-3": "Segui le istruzioni sullo schermo per registrare un nuovo account, verificare la tua email ed entrare in lista d'attesa."
+            },
+            "googlePlay": {
+                "title": "Collega l'account Google Play",
+                "instructions-1": "Non serve nient'altro! Quando sostieni il gioco dall'app Android tramite Google Play, il pagamento viene collegato automaticamente al tuo account WalkScape."
+            }
         },
         "faq": {
             "whatIs": {
@@ -81,7 +95,7 @@
             "title": "FAQ",
             "lastUpdated": "Ultimo Aggiornamento",
             "howCanIGet": {
-                "answer": "WalkScape è in Closed Beta, il che significa che è necessario essere invitati per giocare. Invitiamo i giocatori che hanno compilato una domanda di iscrizione, poiché abbiamo bisogno di nuovi tester. I tempi di attesa variano, ma la maggior parte dei giocatori riceve un invito in pochi mesi. Ti verrà garantito un invito immediato al gioco se hai supportato il progetto su Patreon o Buy Me a Coffee.",
+                "answer": "WalkScape è in Closed Beta, il che significa che è necessario essere invitati per giocare. Invitiamo i giocatori che hanno compilato una domanda di iscrizione, poiché abbiamo bisogno di nuovi tester. I tempi di attesa variano, ma la maggior parte dei giocatori riceve un invito in pochi mesi. Ti verrà garantito un invito immediato al gioco se hai supportato il progetto su Patreon, Buy Me a Coffee o Google Play.",
                 "question": "Come posso ottenere il gioco?"
             },
             "support": {
