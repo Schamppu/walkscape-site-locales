@@ -56,8 +56,9 @@
   "singulars": {
     "callToAction": {
       "playNow": "Gioca Ora!",
+      "playOnIOS": "Gioca su iOS",
       "registerNow": "<0>Registrati adesso</0> per candidarti ad un invito o per <1>supportarci</1> garantendoti l'accesso!",
-      "supportToStart": "I sostenitori di <0>Patreon</0> e <1>Buy Me a Coffee</1> possono iniziare a giocare subito!",
+      "supportToStart": "I sostenitori di <0>Patreon</0>, <1>Buy Me a Coffee</1> e <2>Google Play</2> possono iniziare a giocare subito!",
       "waveActive": "Stiamo mandando adesso gli inviti per la Beta!",
       "waveUndefined": "La prossima ondata della Closed Beta sta arrivando! Iscriviti alla nostra <0>newsletter</0> e seguici sui nostri <1>social media</1> per rimanere aggiornato!"
     },
@@ -102,7 +103,7 @@
       "title": "Notizie"
     },
     "screenshotsSection": {
-      "description": "Screenshot del gioco che illustrano alcune delle meccaniche. Potete trovarne altri nel nostro subreddit!",
+      "description": "Screenshot del gioco che illustrano alcune delle meccaniche. Puoi trovarne altri nel nostro subreddit!",
       "title": "Screenshot"
     },
     "social": {
