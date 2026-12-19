@@ -133,6 +133,10 @@
             "title": "Úkoly",
             "content": "Jako poslední hlavní prvek budou představeny úkoly, které hráčům poskytnou ručně vytvořený příběhový obsah k hrání.",
             "date": "2. čtvrtletí 2025"
+        },
+        "adventurersGuild": {
+            "date": "12. Června, 2025",
+            "title": "Aktualizace pro nové hráče a Dobrodružný cech"
         }
     }
 }
