@@ -12,7 +12,7 @@
                 "instructions-1": "Vytvořte si účet na <0>portálu WalkScape</0>. Nezapomeňte ověřit svou e-mailovou adresu (ověřovací e-maily občas končí ve složce se spamem).",
                 "instructions-2": "Přejděte na stránku <1>Účet</1> a vyberte <2>Požádat o přístup k beta verzi</2>.",
                 "instructions-3": "Počkejte na pozvánku. Pozvánky čas od času rozesíláme, proto sledujte svou e-mailovou schránku.",
-                "title": "Chcete-li se zdarma zaregistrovat:",
+                "title": "Zaregistrujte se zdarma na Portalu",
                 "noteContent": "Najednou bude rozeslán omezený počet pozvánek, ale přístup si můžete zajistit tím, že se stanete podporovatelem! Čtěte dál, pokud jste si již zaregistrovali účet na portálu a <0>hru podpořili</0>."
             },
             "oauth": {
@@ -23,12 +23,26 @@
                 "instructions-4": "Pokud vše proběhne v pořádku, měla by se zobrazit obrazovka s potvrzením o úspěšném propojení. V takovém případě je váš účet propojen a stav vašeho předplatného by se měl okamžitě zobrazit na obrazovce Účet. Pokud se něco pokazí, můžete zkusit propojit účet pomocí e-mailu a kódu, jak je popsáno níže."
             },
             "email": {
-                "title": "Propojení účtu s e-mailem a kódem (BMAC):",
+                "title": "Propojení účtu s Buy Me a Coffee",
                 "instructions-2": "Zadejte e-mailovou adresu používanou pro váš účet Patreon/BMAC do příslušného pole a klikněte na <4>ZÍSKAT KÓD</4>.",
                 "instructions-3": "Na uvedenou adresu byste měli obdržet e-mail s ověřovacím kódem. Zadejte kód na stránce účtu a klikněte na <4>PROPOJIT ÚČET</4>.",
                 "instructions-4": "Tím by mělo být vše hotovo a stav vašeho předplatného by měl být viditelný na stránce účtu. Upozorňujeme, že v některých případech může úplná synchronizace systému trvat i několik hodin."
             },
-            "instructions-finish": "Pokud to však trvalo déle než 4 hodiny nebo máte s procesem jakékoli jiné problémy, zkuste se podívat na sekci Často kladené otázky níže nebo nás <0>kontaktujte</0>."
+            "instructions-finish": "Pokud to však trvalo déle než 4 hodiny nebo máte s procesem jakékoli jiné problémy, zkuste se podívat na sekci Často kladené otázky níže nebo nás <0>kontaktujte</0>.",
+            "tabs": {
+                "android": "Android",
+                "ios": "iOS"
+            },
+            "app": {
+                "title": "Zaregistrujte se v aplikaci zdarma",
+                "instructions-1": "Stáhni si hru přes <5>Google Play Store</5>.",
+                "instructions-2": "Vyber si jazyk a zdroj kroků.",
+                "instructions-3": "Postupujte podle pokynů na obrazovce, zaregistrujte si nový účet, ověřte svůj e-mail a přidejte se na čekací listinu."
+            },
+            "googlePlay": {
+                "title": "Propojit Google Play účet",
+                "instructions-1": "Nejsou potřeba žádné další kroky! Když poskytnete podporu prostřednictvím aplikace pro Android s využitím služby Google Play, platba se automaticky propojí s vaším účtem WalkScape."
+            }
         },
         "faq": {
             "title": "Často kladené otázky",
@@ -39,7 +53,7 @@
             },
             "howCanIGet": {
                 "question": "Jak můžu hru získat?",
-                "answer": "WalkScape je v uzavřené beta verzi, což znamená, že do hry musíte být pozváni. Zveme hráče, kteří vyplnili přihlášku, protože potřebujeme nové testery. Doby čekání se liší, ale většina hráčů pozvánku dostane po několika měsících. Pokud jste projekt podpořili na Patreonu nebo Přispěli na kafe, máte zaručenou okamžitou pozvánku do hry."
+                "answer": "WalkScape je v uzavřené beta verzi, což znamená, že do hry musíte být pozváni. Zveme hráče, kteří vyplnili přihlášku, protože potřebujeme nové testery. Doby čekání se liší, ale většina hráčů pozvánku dostane po několika měsících. Pokud jste projekt podpořili na Patreonu nebo na Buy Me a Coffee, máte zaručenou okamžitou pozvánku do hry."
             },
             "closedBetaEnd": {
                 "question": "Kdy hra opustí status uzavřené bety?",
