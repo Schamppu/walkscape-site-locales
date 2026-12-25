@@ -3,7 +3,7 @@
         "getGame": {
             "free": {
                 "noteContent": "Se enviará una cantidad limitada de invitaciones cada cierto tiempo, ¡pero puedes asegurarte el acceso apoyándonos! Continúa leyendo si ya has creado una cuenta en el portal y <0>apoyado al juego</0>.",
-                "title": "Para registrarse de forma gratuita:",
+                "title": "Regístrate gratis en el Portal",
                 "note": "Nota",
                 "instructions-1": "Crea una cuenta en el <0>Portal de WalkScape</0>. Asegúrate de que verificas tu dirección de correo electrónico (el correo de verificación termina, a veces, en la carpeta de spam).",
                 "instructions-2": "Dirígete a la página de <1>Cuenta</1> y selecciona <2>Solicitar acceso a la Beta</2>.",
@@ -23,7 +23,17 @@
                 "instructions-3": "Deberías de recibir un correo electrónico con un código de verificación, en la dirección de correo indicada anteriormente. Introduce el código en al pagina de tu cuenta y pulsa <4>VINCULAR CUENTA</4>.",
                 "instructions-4": "Con eso debería de ser suficiente. Tu estado de suscripción estará disponible en la página de Cuenta. Por favor, ten presente que en algunos casos, la sincronización del sistema puede tardar varias horas."
             },
-            "instructions-finish": "Sin embargo, si la sincronización tarda mas de cuatro horas o has encontrado otros problemas con el proceso, intenta buscar en la sección de preguntas frecuentes o <0>contáctanos</0>."
+            "instructions-finish": "Sin embargo, si la sincronización tarda mas de cuatro horas o has encontrado otros problemas con el proceso, intenta buscar en la sección de preguntas frecuentes o <0>contáctanos</0>.",
+            "tabs": {
+                "android": "Android",
+                "ios": "iOS"
+            },
+            "app": {
+                "title": "Regístrate gratis en la aplicación",
+                "instructions-1": "Descarga el juego a través de <5>Google Play Store</5>.",
+                "instructions-2": "Selecciona el lenguaje y la procedencia del cálculo de pasos.",
+                "instructions-3": "Sigue las instrucciones en pantalla para registrar una nueva cuenta, verificar tu correo electrónico y unirte a la lista de espera."
+            }
         },
         "faq": {
             "monetization": {
